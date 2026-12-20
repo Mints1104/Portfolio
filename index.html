@@ -168,6 +168,56 @@
 
         <article
           class="project-card"
+          data-images="assets/MogiTrackerHome.jpg, assets/MogiTrackerProfile.png, assets/MogiTrackerOverlay.jpg, assets/MogiTrackerHistory.jpg"
+          data-captions="The bot's website, with an example stream overlay | A player's statistics in Discord, from the /profile command | Customising the stream overlay, with a live preview (example data) | Points per match over time, from the /mogi_history command (example data)"
+        >
+          <div class="project-image-wrapper">
+            <img
+              class="project-image"
+              loading="lazy"
+              src="assets/MogiTrackerHome.jpg"
+              alt="Mogi Tracker website showing an example stream overlay with ten races logged"
+            />
+            <span class="project-image-badge">4 images</span>
+          </div>
+          <div class="project-body">
+            <p class="project-meta">2026 · Personal project</p>
+            <h3>Mogi Tracker: Discord bot</h3>
+            <p>
+              A Discord bot for Mario Kart World players to record their
+              competitive matches, known as mogis. Players type a track and
+              placement after each race, and the bot adds up their points and
+              saves the results.
+            </p>
+            <ul class="project-points">
+              <li>
+                Used by 36 players across 18 Discord servers, with 636 matches
+                tracked as of December 2026.
+              </li>
+              <li>
+                16 slash commands for logging and correcting races, player
+                profiles, track statistics and charts of results over time.
+              </li>
+              <li>
+                A live overlay for streamers, served by the bot, that shows the
+                current match in OBS and can be customised in the browser.
+              </li>
+              <li>
+                Runs on an Oracle Cloud Linux server. The deploy script runs the
+                227 pytest tests first and restores the old version if the new
+                one fails to start.
+              </li>
+            </ul>
+            <ul class="project-tech" aria-label="Technologies"><li>Python</li><li>discord.py</li><li>SQLite</li><li>aiohttp</li><li>Matplotlib</li><li>pytest</li><li>Oracle Cloud</li></ul>
+            <div class="project-links">
+              <a href="https://mogitracker.com" target="_blank" rel="noopener">Website</a>
+              <a href="https://github.com/Mints1104/MogiTrackerBot" target="_blank" rel="noopener">Source code</a>
+            </div>
+          </div>
+        </article>
+
+        <article
+          class="project-card"
           data-images="assets/MKWorldLoungeStatsPlayer.png, assets/MKWorldLoungeStatsHome.png, assets/MKWorldLoungeStatsLeaderboard.png"
           data-captions="Player statistics, MMR history, score distribution and recent events | Player search | Leaderboard with filters"
         >
